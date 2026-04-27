@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoEarn | Saving Environment, Earning Money</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <div class="top-bar">
+        <div class="container d-flex justify-between align-center">
+            <div class="contact-info">📞 +998 90 123 45 67 | 📧 info@ecoearn.uz</div>
+            <div class="top-actions">
+                <button id="themeToggle">🌓 Rejimni o'zgartirish</button>
+            </div>
+        </div>
+    </div>
+
+    <header id="mainHeader">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">🌍</div>
+                <div class="logo-text">
+                    <span class="main-name">EcoEarn</span>
+                    <span class="sub-name">Saving & Earning</span>
+                </div>
+            </div>
+            <nav>
+                <div class="language-switcher">
+    <button onclick="changeLanguage('uz')" class="lang-btn">UZ</button>
+    <button onclick="changeLanguage('en')" class="lang-btn">EN</button>
+</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Asosiy</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#tasks">Narxlar</a></li>
+                    <li><a href="#instructions">Yo'riqnoma</a></li>
+                    <li><a href="#upload">Hisobot yuborish</a></li>
+                    <li><a href="#reviews">Sharhlar</a></li>
+                    <li><a href="#contact" class="btn-nav">Bog'lanish</a></li>
+                </ul>
+            </nav>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-text">Tabiatni asrash endi <span class="highlight">daromadli!</span></h1>
+            <p>Bizning platforma orqali siz atrof-muhitga foyda keltirasiz va har bir harakatingiz uchun real pul ishlaysiz.</p>
+            <div class="hero-actions">
+                <a href="#upload" class="btn btn-primary pulse">Hoziroq boshlash</a>
+                <a href="#tasks" class="btn btn-outline">Narxlarni ko'rish</a>
+            </div>
+        </div>
+        <div class="scroll-down"></div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container grid-4">
+            <div class="stat-card">
+                <h2 class="counter" data-target="1500">0</h2>
+                <p>Ekilgan daraxtlar</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="850">0</h2>
+                <p>Qush uyalari</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="120">0</h2>
+                <p>Faol ko'ngillilar</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="50">0</h2>
+                <p>To'langan (mln so'm)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tasks" class="tasks-detailed">
+        <div class="container">
+            <div class="section-header">
+                <h2>Vazifalar va Mukofotlar</h2>
+                <p>Har bir bajarilgan ish uchun belgilangan narxlar shaffof tarzda ko'rsatilgan.</p>
+            </div>
+            <div class="tasks-grid">
+                <div class="task-item" data-price="40000">
+                    <div class="task-img bird"></div>
+                    <h3>Qushlarga in qurish</h3>
+                    <ul>
+                        <li>Kamida 20x20 sm o'lchamda</li>
+                        <li>Mustahkam taxtadan</li>
+                        <li>Xavfsiz balandlikda osish</li>
+                    </ul>
+                    <div class="price-box">40,000 UZS</div>
+                </div>
+                <div class="task-item" data-price="30000">
+                    <div class="task-img tree"></div>
+                    <h3>Ko'chat ekish</h3>
+                    <ul>
+                        <li>Mevali yoki manzarali</li>
+                        <li>Yillik sug'orish rejasi bilan</li>
+                        <li>Joylashuv aniq ko'rinishi shart</li>
+                    </ul>
+                    <div class="price-box">30,000 UZS</div>
+                </div>
+                <div class="task-item" data-price="5000">
+                    <div class="task-img flower"></div>
+                    <h3>Gullar ekish</h3>
+                    <ul>
+                        <li>Ko'p yillik gullar</li>
+                        <li>Bir donasi uchun to'lov</li>
+                        <li>Kamida 5 ta ekish tavsiya etiladi</li>
+                    </ul>
+                    <div class="price-box">5,000 UZS / dona</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="upload" class="upload-area">
+        <div class="container">
+            <div class="form-card">
+                <div class="form-left">
+                    <h3>Hisobotingizni yuboring</h3>
+                    <p>Rasmlar va videolarni yuklang, biz ularni 24 soat ichida tekshiramiz.</p>
+                    <div id="calculatorDisplay">
+                        <span>Kutilayotgan daromad:</span>
+                        <h2 id="totalEstimation">0 UZS</h2>
+                    </div>
+                </div>
+                <form id="ecoForm" class="form-right">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Ism-sharifingiz</label>
+                            <input type="text" id="userName" placeholder="Masalan: Ali Valiyev" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Telefon raqam</label>
+                            <input type="tel" id="userPhone" placeholder="+998" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Vazifa turi</label>
+                        <select id="taskSelect">
+                            <option value="none">Tanlang...</option>
+                            <option value="birdhouse">Qushlarga in qurish</option>
+                            <option value="tree">Ko'chat ekish</option>
+                            <option value="flower">Gullar ekish</option>
+                        </select>
+                    </div>
+
+                    <div id="quantityWrapper" class="input-group hide">
+                        <label>Soni (dona)</label>
+                        <input type="number" id="taskQty" min="1" value="1">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Media fayllar (Rasm/Video)</label>
+                        <div class="drag-drop-zone" id="dropZone">
+                            <span>Fayllarni shu yerga tashlang yoki bosing</span>
+                            <input type="file" id="fileInput" multiple accept="image/*,video/*" hidden>
+                        </div>
+                        <div id="filePreview"></div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Tasdiqlash va Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h4>EcoEarn</h4>
+                <p>Biz kelajak avlod uchun yashil dunyo qoldirishni maqsad qilganmiz.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="#">Qoidalar</a></li>
+                    <li><a href="#">Maxfiylik siyosati</a></li>
+                    <li><a href="#">Yordam</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Biz ijtimoiy tarmoqlarda</h4>
+                <div class="social-icons">
+                    <span>TG</span> <span>IG</span> <span>FB</span>
+                </div>
+            </div>
+        </div>
+        <div class="copy">© 2026 Saving Environment, Earning Money.</div>
+    </footer>
+    <section id="leaderboard" class="leaderboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tabiat Qahramonlari</h2>
+                <p>Eng ko'p hissa qo'shgan va eng ko'p daromad topgan ko'ngillilarimiz.</p>
+            </div>
+            <div class="leader-tabs">
+                <button class="tab-btn active" data-target="weekly">Haftalik</button>
+                <button class="tab-btn" data-target="all-time">Barcha vaqtlar</button>
+            </div>
+            <div class="table-wrapper">
+                <table id="leaderboardTable">
+                    <thead>
+                        <tr>
+                            <th>O'rin</th>
+                            <th>Ism-sharif</th>
+                            <th>Vazifalar</th>
+                            <th>Daraja</th>
+                            <th>Daromad</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboardBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Amalga oshirilgan ishlar</h2>
+                <p>Ko'ngillilarimiz tomonidan yuborilgan so'nggi fotohisobotlar.</p>
+            </div>
+            <div class="gallery-filters">
+                <span class="filter-item active" data-filter="all">Hammasi</span>
+                <span class="filter-item" data-filter="birdhouse">Qush uyalari</span>
+                <span class="filter-item" data-filter="trees">Daraxtlar</span>
+                <span class="filter-item" data-filter="flowers">Gullar</span>
+            </div>
+            <div class="gallery-grid" id="mainGallery">
+                </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <div class="map-card">
+                <div class="map-info">
+                    <h2>Yashil Hududlar</h2>
+                    <p>O'zbekiston bo'ylab biz ekkan daraxtlar va o'rnatilgan inlar xaritasi.</p>
+                    <div class="map-stats">
+                        <div class="m-stat"><strong>12</strong> Viloyat</div>
+                        <div class="m-stat"><strong>145</strong> Hudud</div>
+                    </div>
+                </div>
+                <div class="map-visual" id="ecoMap">
+                    <div class="map-pin" style="top: 20%; left: 30%;"></div>
+                    <div class="map-pin" style="top: 50%; left: 60%;"></div>
+                    <div class="map-pin" style="top: 40%; left: 45%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="text-center mb-5">Savollaringiz bormi?</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">Pulni qanday qilib yechib olsam bo'ladi? <span class="arrow">▼</span></div>
+                    <div class="faq-answer">Hisobotingiz tasdiqlangach, pulingizni Click, Payme yoki bank kartangizga 2 soat ichida o'tkazib beramiz.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Rasm sifatiga talablar bormi? <span class="arrow">▼</span></div>
+                    <div class="faq-answer">Ha, rasm aniq va jarayon boshidan oxirigacha ko'rsatilgan bo'lishi kerak. Geolokatsiya yoqilgan bo'lishi tavsiya etiladi.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Bitta odam nechta ko'chat ekishi mumkin? <span class="arrow">▼</span></div>
+                    <div class="faq-answer">Hech qanday cheklov yo'q! Qancha ko'p eksangiz, shuncha ko'p daromad topasiz va nishonlarga ega bo'lasiz.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="live-feed" class="feed-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Jonli Harakatlar</h2>
+                <div class="live-indicator"><span></span> LIVE</div>
+            </div>
+            <div id="feedContainer" class="feed-wrapper">
+                </div>
+        </div>
+    </section>
+
+    <section class="partners-section">
+        <div class="container">
+            <div class="partners-slider">
+                <div class="partner-logo">🌿 EcoWorld</div>
+                <div class="partner-logo">☀️ SolarCity</div>
+                <div class="partner-logo">💧 PureWater</div>
+                <div class="partner-logo">🚲 GreenBike</div>
+                <div class="partner-logo">♻️ ReCycle-UZ</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-area">
+        <div class="container">
+            <div class="newsletter-box">
+                <div class="newsletter-content">
+                    <h3>Yashil yangiliklardan xabardor bo'ling</h3>
+                    <p>Yangi vazifalar va bonuslar haqida birinchilardan bo'lib biling.</p>
+                </div>
+                <form class="newsletter-form" id="newsForm">
+                    <input type="email" placeholder="Emailingizni kiriting" required>
+                    <button type="submit">Obuna bo'lish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="notificationToast" class="toast">
+        <div class="toast-content">
+            <div class="toast-icon">✅</div>
+            <div class="toast-text">
+                <span id="toastTitle">Muvaffaqiyatli!</span>
+                <p id="toastBody">Xabaringiz yuborildi.</p>
+            </div>
+        </div>
+        <div class="toast-progress"></div>
+    </div>
+    <section id="dashboard" class="dashboard-preview section-padding">
+        <div class="container">
+            <div class="dashboard-card">
+                <div class="dash-sidebar">
+                    <div class="user-profile">
+                        <div class="user-avatar">👤</div>
+                        <h4>Xush kelibsiz, Qahramon!</h4>
+                    </div>
+                    <ul class="dash-menu">
+                        <li class="active">📊 Umumiy statistika</li>
+                        <li>💰 To'lovlar tarixi</li>
+                        <li>🏆 Mening nishonlarim</li>
+                        <li>⚙️ Sozlamalar</li>
+                    </ul>
+                </div>
+                <div class="dash-main">
+                    <div class="dash-header">
+                        <h3>Sizning Eko-Faolligingiz</h3>
+                        <button class="btn btn-sm btn-accent">Pulni yechish</button>
+                    </div>
+                    <div class="dash-stats-grid">
+                        <div class="d-stat-box">
+                            <span>Jami daromad</span>
+                            <h2>450,000 UZS</h2>
+                        </div>
+                        <div class="d-stat-box">
+                            <span>Bajarilgan ishlar</span>
+                            <h2>12 ta</h2>
+                        </div>
+                        <div class="d-stat-box">
+                            <span>Darajangiz</span>
+                            <h2 class="text-primary">Kumush</h2>
+                        </div>
+                    </div>
+                    <div class="recent-activity">
+                        <h4>Oxirgi harakatlar</h4>
+                        <div class="activity-row">
+                            <span class="act-icon">🌳</span>
+                            <p>3 ta archa ekildi - <strong>Kutilmoqda</strong></p>
+                            <span class="act-date">Bugun, 10:20</span>
+                        </div>
+                        <div class="activity-row">
+                            <span class="act-icon">🐦</span>
+                            <p>Qush uyasi o'rnatildi - <strong>Tasdiqlandi</strong></p>
+                            <span class="act-date">Kecha, 14:45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Eko-Maslahatlar</h2>
+                <p>Tabiatni asrash va ko'chatlarni to'g'ri parvarish qilish bo'yicha mutaxassislar tavsiyasi.</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1416870230180-d17ec7df053b?auto=format&fit=crop&w=500&q=80');"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">20-Aprel, 2026</span>
+                        <h3>Ko'chatni qanday to'g'ri ekish kerak?</h3>
+                        <p>Ekish chuqurligi va o'g'itlash sirlari haqida batafsil ma'lumot...</p>
+                        <a href="#" class="read-more">Davomini o'qish →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1599421141473-d10f842600fa?auto=format&fit=crop&w=500&q=80');"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">15-Aprel, 2026</span>
+                        <h3>Qush inlarini qayerga o'rnatish foydali?</h3>
+                        <p>Qaysi balandlik va qaysi tomonga qaratib osish qushlar uchun xavfsiz?</p>
+                        <a href="#" class="read-more">Davomini o'qish →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1466692476877-396414fdac24?auto=format&fit=crop&w=500&q=80');"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">10-Aprel, 2026</span>
+                        <h3>Suvni tejashning 5 ta oddiy usuli</h3>
+                        <p>Tomchilab sug'orish tizimini uy sharoitida qanday yasash mumkin?</p>
+                        <a href="#" class="read-more">Davomini o'qish →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <nav>
+    <ul>
+        <li><a href="#tasks" id="navTasks">Vazifalar</a></li>
+        <li><a href="#stats" id="navStats">Statistika</a></li>
+        <li><a href="#leaderboard" id="navLeaderboard">Reyting</a></li>
+        <li><a href="#blog" id="navBlog">Blog</a></li>
+    </ul>
+</nav>
+
+<h1 id="mainTitle">Tabiatni asrang va <span class="highlight">daromad toping</span></h1>
+
+<div class="language-switcher">
+    <button onclick="changeLanguage('uz')">UZ</button>
+    <button onclick="changeLanguage('en')">EN</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
